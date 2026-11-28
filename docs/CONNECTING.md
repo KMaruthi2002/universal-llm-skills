@@ -33,10 +33,11 @@ ln -s ~/universal-llm-skills/skills/* ~/.claude/skills/
 Under Settings → Capabilities → Skills, upload a skill as a zip of its folder:
 
 ```bash
+mkdir -p dist
 cd skills && for d in */; do (cd "$d" && zip -qr "../../dist/${d%/}.zip" .); done
 ```
 
-(Create `dist/` first.) Upload the skills you use most. Alternatively, add the repo to a Project's knowledge and paste `AGENTS.md` into the project instructions.
+The zips are written to `dist/` in the repository root (git-ignored). Upload the skills you use most. Alternatively, add the repo to a Project's knowledge and paste `AGENTS.md` into the project instructions.
 
 ## Claude API / Agent SDK
 

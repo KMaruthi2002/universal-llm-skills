@@ -62,7 +62,7 @@ catalog.json, llms.txt  generated machine-readable indexes
 skills/<name>/SKILL.md  one folder per skill (+ optional references/, scripts/, examples/)
 docs/SKILL_STANDARD.md  the format and quality bar
 docs/CONNECTING.md      setup for each tool
-scripts/                validate.py and build_catalog.py (Python standard library only)
+scripts/                validate.py, build_catalog.py and skill_lab_sync.py (Python standard library only)
 .claude-plugin/         Claude Code plugin and marketplace manifests
 ```
 
